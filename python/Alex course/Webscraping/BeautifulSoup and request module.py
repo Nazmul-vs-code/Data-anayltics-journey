@@ -1,7 +1,7 @@
 from bs4 import BeautifulSoup
 import requests
 
-url = 'https://tiiny.host/test-html/'
+url = 'https://www.scrapethissite.com/pages/forms/'
 
 res = requests.get(url)
 

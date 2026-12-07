@@ -11,13 +11,15 @@ if not api_key:
 cmc = CoinMarketCap(api_key=api_key)
 data = cmc.cryptocurrency.listings_latest(
     start="1",
-    limit="10",
+    limit="15",
     convert="USD",
 )
 
 data = data.to_dict()
 
-new_data = pd.json_normalize(data)
+df = pd.json_normalize(data['data'])
+
+df['Timestamp'] = pd.to_datetime('now')
 
 
-print(new_data)
+print(df)

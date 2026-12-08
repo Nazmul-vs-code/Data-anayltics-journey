@@ -109,3 +109,17 @@ sns.catplot(y='quote.USD.price', x='Timestamp', data=bitCoinData, kind='point', 
 plt.show()
 
 # print(bitCoinData)
+
+
+
+
+# ---------------------------------------------- > WOrks
+
+# 'updated :
+# >> - normal data cleaning
+# >> - adding timstamp
+# >> - saving into csv from api calles of cryptodata
+# >> - grouping for minimal cyrpto data test based on crypto currency name
+# >> - then again etting data from that saved CSV
+# >> - Visualizing cyrto data based on grouping
+# >> - Visualizing bitcoin from few minutes global bitcoin"s survey data '

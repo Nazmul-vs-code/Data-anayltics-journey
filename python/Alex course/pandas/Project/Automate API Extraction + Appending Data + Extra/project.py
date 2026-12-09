@@ -19,7 +19,7 @@ df = pd.DataFrame()
 
 def api_runner () :
     global df
-    api_key = "31ebdad6b3d442c0b833c698882ed5fd"
+    api_key = os.getenv("CMC_PRO_API_KEY")
     if not api_key:
         raise ValueError("Set CMC_PRO_API_KEY before running this script.")
 
